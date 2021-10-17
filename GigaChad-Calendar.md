@@ -5,5 +5,5 @@
 ### Use Case Diagram
 ![UML is broken](https://github.com/eukuz/GigaChad/blob/main/ProjFiles/UseCaseGigaChadCalendar.png)
 
-### Прототип UML основных классов:
-![UML is broken](https://github.com/eukuz/GigaChad/blob/main/ProjFiles/UML%20Class%20Diagram.png)
+### Диаграмма БД:
+![UML is broken](https://github.com/eukuz/GigaChad/blob/main/ProjFiles/DBDiagram.png)
