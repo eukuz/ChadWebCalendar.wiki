@@ -3,7 +3,7 @@
 [Список основных компонент](https://docs.google.com/presentation/d/1EHAuic6VEc4WWjv3xvLl9o0hZf4oj_PLwX7UHI807nI/edit#slide=id.gf721d868d2_0_22)<br/>
 
 ### Use Case Diagram
-![UML is broken](https://github.com/eukuz/GigaChad/blob/main/ProjFiles/UseCaseGigaChadCalendar.png)
+![UML is broken](https://github.com/eukuz/GigaChad/blob/main/ProjFiles/UseCase.png)
 
 ### Диаграмма БД:
 ![UML is broken](https://github.com/eukuz/GigaChad/blob/main/ProjFiles/DBDiagram.png)
